@@ -3,8 +3,8 @@
  * Fails CI when an HTML file references a local file that does not exist.
  *
  * This guards against the class of bug where an asset path is mistyped and the
- * browser silently 404s it (for example `assets/` vs `assest/`), which leaves
- * pages without their shared navbar or styles.
+ * browser silently 404s it, which leaves pages without their shared navbar or
+ * styles.
  */
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, dirname, resolve, relative, sep } from 'node:path';
